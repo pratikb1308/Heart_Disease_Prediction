@@ -1,0 +1,78 @@
+.bp-select-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef2ff, #ecfeff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .bp-select-card {
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 38px 32px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
+  
+  .bp-select-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 8px;
+  }
+  
+  .bp-select-subtitle {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 30px;
+  }
+  
+  .bp-select-btn {
+    width: 100%;
+    padding: 18px;
+    border-radius: 18px;
+    border: none;
+    margin-bottom: 18px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: all 0.25s ease;
+  }
+  
+  .bp-select-btn span {
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.9;
+  }
+  
+  .bp-select-btn.machine {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+  }
+  
+  .bp-select-btn.manual {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: #ffffff;
+  }
+  
+  .bp-select-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  }
+  
+  .bp-select-skip {
+    margin-top: 12px;
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  

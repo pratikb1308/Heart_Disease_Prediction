@@ -1,0 +1,135 @@
+/* SettingsPage.css - Simple Calm Theme */
+
+.settings-container {
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+}
+
+/* Header */
+.settings-header {
+  font-size: 26px;
+  font-weight: bold;
+  color: #065f46; /* sage green */
+  margin: 20px 0;
+}
+
+/* Cards */
+.settings-card {
+  width: 95%;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 10px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.settings-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Toggle */
+.row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #059669;
+}
+
+/* Logout */
+.logout-card {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+/* Modal Background */
+.modal-background {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal */
+.modal-container {
+  width: 90%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Modal Header */
+.modal-header {
+  font-size: 20px;
+  font-weight: bold;
+  color: #065f46;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Modal Cards */
+.modal-card {
+  margin: 8px 0;
+  padding: 12px;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* Inputs */
+.profile-input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+/* Buttons */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #059669;
+  color: #ffffff;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #047857;
+}
+
+.close-button {
+  margin-top: 10px;
+  background-color: #6b7280;
+  padding: 12px;
+  border-radius: 10px;
+  color: #ffffff;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+.close-button:hover {
+  background-color: #4b5563;
+}

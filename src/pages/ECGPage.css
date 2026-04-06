@@ -1,0 +1,142 @@
+.ecg-page-container {
+  min-height: 100vh;
+  background-color: #0f172a;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ecg-page-content {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ecg-page-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ecg-page-icon {
+  font-size: 24px;
+}
+
+.ecg-page-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 0;
+}
+
+.ecg-page-visual-section {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.ecg-page-subtitle {
+  color: #94a3b8;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.ecg-page-card {
+  width: 100%;
+  background-color: #1e293b;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.ecg-page-label {
+  display: block;
+  color: #cbd5f5;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.ecg-page-input {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 5px;
+  border: none;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.ecg-page-input:focus {
+  outline: none;
+  border: 2px solid #38bdf8;
+}
+
+.ecg-page-calc-button {
+  width: 100%;
+  margin-top: 15px;
+  background-color: #2563eb;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.ecg-page-calc-button:hover {
+  background-color: #1d4ed8;
+}
+
+.ecg-page-stats-box {
+  margin-top: 20px;
+  background-color: #22c55e;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.ecg-page-stat-text {
+  color: #fff;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.ecg-page-next-button {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 20px;
+  background-color: #f97316;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.ecg-page-next-button:hover {
+  background-color: #ea580c;
+}
+
+.ecg-page-save-status {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+.ecg-page-save-text {
+  color: #e5e7eb;
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+}

@@ -1,0 +1,122 @@
+.welcome-heartsense-container {
+  min-height: 100vh;
+  background-color: #f0f4f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.welcome-top-circle {
+  position: absolute;
+  top: -90px;
+  right: -90px;
+  width: 180px;
+  height: 180px;
+  background-color: #6c5ce7;
+  border-radius: 90px;
+  opacity: 0.3;
+}
+
+.welcome-bottom-circle {
+  position: absolute;
+  bottom: -120px;
+  left: -120px;
+  width: 240px;
+  height: 240px;
+  background-color: #00cec9;
+  border-radius: 120px;
+  opacity: 0.2;
+}
+
+.welcome-card-outer {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 25px;
+  background-color: #4a6df6;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  padding: 3px;
+  z-index: 1;
+}
+
+.welcome-card-inner {
+  background-color: #5b78f6;
+  border-radius: 22px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.welcome-heart-icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.welcome-heartsense-title {
+  font-size: 30px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 8px 0;
+  text-align: center;
+}
+
+.welcome-heartsense-subtitle {
+  font-size: 18px;
+  color: #ffeaa7;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.welcome-heartsense-description {
+  font-size: 15px;
+  color: #e0e6ff;
+  line-height: 22px;
+  text-align: left;
+  width: 100%;
+  margin: 0 0 10px 0;
+}
+
+.welcome-features {
+  align-self: flex-start;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.welcome-feature {
+  font-size: 14px;
+  color: #f0f4ff;
+  margin: 0 0 4px 0;
+}
+
+.welcome-cta-button {
+  background-color: #ff6b81;
+  padding: 14px 40px;
+  border-radius: 20px;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4);
+}

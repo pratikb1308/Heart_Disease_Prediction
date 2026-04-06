@@ -1,0 +1,84 @@
+.quiz-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .quiz-card, .result-card {
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    text-align: center;
+  }
+  
+  .quiz-card h2, .result-card h2 {
+    margin-bottom: 15px;
+  }
+  
+  .quiz-btn {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .quiz-btn:hover {
+    opacity: 0.9;
+  }
+  
+  .progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #eee;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .progress {
+    height: 100%;
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    border-radius: 10px;
+  }
+  
+  .step {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 10px solid;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-weight: bold;
+  }
+  
+  .result-text {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .continue-btn {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
