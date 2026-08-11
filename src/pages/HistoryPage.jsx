@@ -131,7 +131,7 @@ function HistoryPage() {
                     <span className="history-risk-icon">
                       {getRiskIcon(item.riskLevel || item.risk)}
                     </span>
-                    {item.riskLevel || item.risk || 'Unknown'}
+                    {item.riskLevel || item.risk || 'Pratik'}
                   </div>
                 </div>
 
